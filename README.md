@@ -5,7 +5,7 @@
 
 ## 받기
 
-- **[최신 판 내려받기 (SAN14Pad_1.0.zip)](https://github.com/hanidayo/san14pad/raw/main/SAN14Pad_1.0.zip)**
+- **[최신 판 내려받기](https://github.com/hanidayo/san14pad/releases/latest)** (Assets에서 zip 파일)
 - 켤 때 새 판이 있으면 받아 두고, 게임이 꺼져 있을 때 스스로 바뀝니다.
 
 ## 필요한 환경
