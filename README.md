@@ -5,7 +5,7 @@
 
 ## 받기
 
-- **[최신 판 내려받기](https://github.com/hanidayo/san14pad/releases/latest)** (Assets에서 zip 파일)
+- **[최신 판 내려받기 (SAN14Pad_1.1.zip)](https://github.com/hanidayo/san14pad/raw/main/SAN14Pad_1.1.zip)** (Assets에서 zip 파일)
 - 켤 때 새 판이 있으면 받아 두고, 게임이 꺼져 있을 때 스스로 바뀝니다.
 
 ## 필요한 환경
@@ -33,6 +33,8 @@
 
 | 입력 | 기능 |
 |---|---|
+| 십자키 | 지도에서 상하좌우 거점 이동 / 메뉴에서 항목 이동 |
+| L1+좌우 / LB+좌우 | 지도에서 파견·지휘 무장 전환 |
 | L스틱 | 커서 이동 |
 | R스틱 | 카메라 이동 |
 | × / A | 결정 |
